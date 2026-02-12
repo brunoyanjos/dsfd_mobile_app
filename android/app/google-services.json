@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "172393737991",
+    "project_id": "dsfd-congress",
+    "storage_bucket": "dsfd-congress.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:172393737991:android:1c0cc4fe87342704f45fa2",
+        "android_client_info": {
+          "package_name": "com.example.dsfd_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkrwz_bmVOkL55IdkerxziQWjuNEA3El0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
